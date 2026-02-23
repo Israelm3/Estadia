@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f1f5f9;
+}
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5e1;
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+    color: white;
+}
+
+.main-content {
+    margin-left: 240px;
+    width: 100%;
+}
+
+.topbar {
+    background: #0f172a;
+    color: white;
+    padding: 15px 25px;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.resumen-card {
+    padding: 20px;
+    text-align: center;
+}

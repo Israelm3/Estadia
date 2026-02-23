@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f1f5f9;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar h5 {
+    font-weight: 600;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 10px 0;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    color: white;
+    font-weight: 500;
+}
+
+/* MAIN */
+.main-content {
+    margin-left: 240px;
+    width: 100%;
+}
+
+/* TOPBAR */
+.topbar {
+    background: #0f172a;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* CARD FORM */
+.formulario-card {
+    border-radius: 14px;
+    border: none;
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    transition: 0.3s;
+}
+
+.formulario-card:hover {
+    transform: translateY(-3px);
+}
+
+/* BOTONES */
+.btn-primary {
+    background-color: #2563eb;
+    border: none;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background-color: #1e40af;
+}
+
+.btn-outline-light {
+    border-color: #94a3b8;
+    color: #e2e8f0;
+}
+
+.btn-outline-light:hover {
+    background: #334155;
+    border-color: #334155;
+}
+
+/* MENSAJE */
+#mensaje {
+    font-weight: 500;
+}

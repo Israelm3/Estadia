@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Trazabilidad</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="d-flex">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h5>Sistema</h5>
+        <hr>
+        <a href="dashboard.html">Inicio</a>
+        <a href="acciones.html">Acciones</a>
+        <a href="metricas.html">Métricas</a>
+        <a href="reportes.html">Reportes</a>
+        <a href="/" onclick="logout()">Cerrar sesión</a>
+    </div>
+
+    <!-- Main -->
+    <div class="main-content">
+
+        <div class="topbar">
+            <span>Polomex S.A de C.V.</span>
+            <span id="nombreUsuario"></span>
+        </div>
+
+        <div class="container mt-4">
+
+            <div class="row">
+
+                <div class="col-md-4">
+                    <div class="card resumen-card shadow-sm">
+                        <h6>Acciones realizadas</h6>
+                        <h3 id="totalAcciones">0</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card resumen-card shadow-sm">
+                        <h6>Último acceso</h6>
+                        <h5 id="ultimoAcceso">--</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card resumen-card shadow-sm">
+                        <h6>Estado del sistema</h6>
+                        <span class="badge bg-success">Operativo</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Acciones recientes -->
+            <div class="card mt-4 shadow-sm p-4">
+                <h5>Acciones recientes</h5>
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Acción</th>
+                            <th>Módulo</th>
+                            <th>Fecha</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaRecientes"></tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

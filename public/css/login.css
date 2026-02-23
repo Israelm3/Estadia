@@ -1,0 +1,82 @@
+/* ===== Fondo con imagen moderna ===== */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    height: 100vh;
+    background: 
+        linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)),
+        url('../img/polo.jpg ') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== Tarjeta estilo corporativo ===== */
+.login-card {
+    width: 400px;
+    border-radius: 16px;
+    border: none;
+    background-color: #f8f6f2; /* tono hueso */
+    backdrop-filter: blur(8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    padding: 35px;
+}
+
+/* ===== Encabezado ===== */
+.login-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-header h4 {
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.login-header p {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+/* ===== Inputs ===== */
+.form-control {
+    height: 48px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 0.9rem;
+}
+
+.form-control:focus {
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 0.15rem rgba(29, 78, 216, 0.2);
+}
+
+/* ===== Botón ===== */
+.btn-primary {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb);
+    border: none;
+    height: 48px;
+    border-radius: 10px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #1e40af, #1d4ed8);
+}
+
+/* ===== Mensajes ===== */
+#mensaje {
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* ===== Footer ===== */
+.login-footer {
+    margin-top: 25px;
+    font-size: 0.75rem;
+    color: #94a3b8;
+    text-align: center;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Métricas</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/metricas.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="d-flex">
+
+<div class="sidebar">
+    <h5>Sistema</h5>
+    <hr>
+    <a href="dashboard.html">Inicio</a>
+    <a href="acciones.html">Acciones</a>
+    <a href="metricas.html" class="active">Métricas</a>
+    <a href="reportes.html">Reportes</a>
+    <a href="/">Cerrar sesión</a>
+</div>
+
+<div class="main-content">
+
+<div class="topbar">
+    <span>Métricas del Sistema</span>
+</div>
+
+<div class="container-fluid mt-4">
+
+<div class="row mb-4">
+    <div class="col-md-4">
+        <div class="card resumen-card">
+            <h6>Total Acciones</h6>
+            <h3 id="total"></h3>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card resumen-card">
+            <h6>Exitosas</h6>
+            <h3 id="exitosos"></h3>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card resumen-card">
+            <h6>Fallidas</h6>
+            <h3 id="fallidos"></h3>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h6>Acciones por Módulo</h6>
+            <canvas id="modulosChart"></canvas>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h6>Acciones por Día</h6>
+            <canvas id="diasChart"></canvas>
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+</div>
+
+<script src="js/metricas.js"></script>
+</body>
+</html>
